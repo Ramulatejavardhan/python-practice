@@ -3,3 +3,5 @@ hash={
     "age": 30
 }
 print(hash["name"])
+hash["city"]="hyd"
+print(hash["city"])
