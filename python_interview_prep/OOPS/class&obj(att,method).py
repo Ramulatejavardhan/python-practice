@@ -4,5 +4,5 @@ class Student:
 s1 = Student()
 s1.name = "Teja"
 s1.age = 21
-print(s1.name)
-s1.study()      
+print(f"{s1.name} age is {s1.age}")
+s1.study()
