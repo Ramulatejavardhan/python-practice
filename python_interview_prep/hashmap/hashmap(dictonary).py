@@ -5,3 +5,4 @@ hash={
 print(hash["name"])
 hash["city"]="hyd"
 print(hash["city"])
+print(10 in hash)
