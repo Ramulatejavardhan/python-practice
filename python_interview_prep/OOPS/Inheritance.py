@@ -1,10 +1,14 @@
 class Animal:
     def eat(self):
         print("Eating")
-class Dog:
+class Dog(Animal):
     def bark(self):
         print("bow bow")
-    def cat_bark(self):
+class Cat(Animal):
+    def bark(self):
         print("meow meow")
-a=Animal()
-a.eat()
+d=Dog()
+d.eat()
+d.bark()
+c=Cat()
+c.bark()
