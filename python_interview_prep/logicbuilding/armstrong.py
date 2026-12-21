@@ -1,9 +1,9 @@
 n=99
 r=0
-tem=n
+temp=n
 b=n
 c=0
-while tem>0:
+while temp>0:
     tem=tem//10
     c=c+1
 while n>0:
