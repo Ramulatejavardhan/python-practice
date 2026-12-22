@@ -8,3 +8,6 @@ class Solution:
         else:
             return True
 obj=Solution()
+print(obj.isPrime(6))
+print(obj.isPrime(4))
+print(obj.isPrime(3))
