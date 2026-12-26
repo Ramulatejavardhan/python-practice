@@ -1,4 +1,5 @@
-file=open("newone.py","w")
+file=open("newone.txt","w")
 file.write("name:tej\n")
 file.write("age:20\n")
+file.close()
 file1=open("newone.py","r")
