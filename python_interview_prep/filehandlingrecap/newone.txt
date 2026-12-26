@@ -1,2 +1,3 @@
 name:tej
 age:20
+loc:aha
