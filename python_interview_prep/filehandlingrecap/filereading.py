@@ -3,6 +3,7 @@ content=file.read()
 print(content)
 file.close()
 
+
 with open("filehandlingrecap/newone.txt","r") as file1:
     content=file1.read()
     print(f"second way {content}")             
