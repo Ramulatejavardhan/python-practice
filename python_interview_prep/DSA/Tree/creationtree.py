@@ -3,5 +3,8 @@ class node():
         self.d=d
         self.left=None
         self.right=None
-obj=node(12)
-print(obj.d,obj.left,obj.right)
+root=node(12)
+print(root.d,root.left,root.right)
+lchild=node(6)
+root.left=lchild
+print(root.left.d)
