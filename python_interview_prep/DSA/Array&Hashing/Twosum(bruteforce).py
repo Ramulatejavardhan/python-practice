@@ -10,3 +10,5 @@ class Twosum():
 obj=Twosum()
 print(obj.twosum(12))
 print(obj.twosum(5))
+# Time complexity:O(n^2)
+# Space complexity:O(1)
