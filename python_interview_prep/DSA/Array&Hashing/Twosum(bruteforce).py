@@ -1,9 +1,9 @@
 n=[2, 5, 16,7,15]
-t=12
-for i in range(len(n)):
-    for j in range(1,len(n)):
-        if n[i]+n[j]==t:
-            print([i,j])
-            break
-        else:
-            pass
+class Twosum():
+    def twosum(self,t):
+        for i in range(len(n)):
+            for j in range(i+1,len(n)):
+                if n[i]+n[j]==t:
+                    return([i,j])
+obj=Twosum()
+print(obj.twosum(12))
