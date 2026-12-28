@@ -5,5 +5,8 @@ class Twosum():
             for j in range(i+1,len(n)):
                 if n[i]+n[j]==t:
                     return([i,j])
+        else:
+            return "pair not found"
 obj=Twosum()
 print(obj.twosum(12))
+print(obj.twosum(5))
