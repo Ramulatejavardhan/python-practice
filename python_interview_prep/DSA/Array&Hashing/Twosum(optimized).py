@@ -4,9 +4,9 @@ a=0
 h={}
 ind=0
 for i in n:
-    h[i]=ind
     a=t-i
     if a in h:
-        print(h[a],h[i])
+        print([h[a],ind])
     else:
-        ind=ind+1
+        h[i]=ind
+    ind=ind+1
