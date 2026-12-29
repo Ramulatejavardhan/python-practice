@@ -10,3 +10,5 @@ for i in n:
     else:
         h[i]=ind
     ind=ind+1
+# Time complexity:O(n)
+# space complexity:O(n)
