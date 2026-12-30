@@ -10,3 +10,5 @@ class Containsdulicate():
             return False
 result=Containsdulicate()
 print(result.containsduplicate([1,2,4,6,2,4]))
+# time complexity:O(n)
+# space complexity:O(n)
