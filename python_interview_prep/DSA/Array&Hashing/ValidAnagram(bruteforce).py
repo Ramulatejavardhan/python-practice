@@ -1,7 +1,5 @@
 s="anagram"
 t="nagaram"
-# s="rat"
-# t="mat"
 m=0
 for i in s:
     if i in t:
