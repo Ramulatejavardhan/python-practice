@@ -1,11 +1,22 @@
-str=["eat","tea","tan","ate","nat","bat"]
-h=[]
-for s in str:
-    if s in h:
-        if s==s+1:
-            h.append([s,s+1])
-        else:
-            h.append([s+1])
+str=["eat","tea"]
+f1={}
+f2={}
+c=0
+for i in str:
+    if i==len(str)-1:
+        for j in i:
+            if j in f2:
+                f2[j]=f2[j]+1
+            else:
+                f2[j]=1
     else:
-        h.append(s)
-print(h)
+        for j in i:
+            if j in f1:
+                f1[j]=f1[j]+1
+            else:
+                f1[j]=1
+    # c=c+1
+if f1!=f2:
+    print([[str[len(str)-2]],[str[len(str)-1]]])
+else:
+    print([str])
