@@ -1,6 +1,8 @@
-str=["eat","tee"]
+str=["eat","tea","tan","ate","nat","bat"]
 f1={}
 f2={}
+g=[]
+l=[]
 for i in range(len(str)):
     if i==1:
         for j in str[i]:
@@ -15,6 +17,6 @@ for i in range(len(str)):
             else:
                 f1[j]=1
 if f1!=f2:
-    print([[str[len(str)-2]],[str[len(str)-1]]])
+    g.append([[str[len(str)]],[str[len(str)]]])
 else:
     print([str])
